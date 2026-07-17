@@ -44,7 +44,7 @@ Si quieres conocer más sobre mi proceso de aprendizaje o conectar conmigo, pued
 
 ---
 
-*"Todo gran programador comenzó escribiendo su primera línea de código."*
+*"Un programador,programa."*
 
 ---
 
